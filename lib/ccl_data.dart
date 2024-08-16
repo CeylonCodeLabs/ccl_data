@@ -1,3 +1,3 @@
 library ccl_data;
 
-export 'package:ccl_data/enums/enums.dart';
+export 'package:ccl_data/enums/enums.dart' show Flavor;
