@@ -12,7 +12,8 @@ enum Flavor {
 }
 
 extension FlavorExtension on Flavor {
-  String get name {
+  /// Human-readable label for this flavor (avoids shadowing Dart's [EnumName.name]).
+  String get label {
     switch (this) {
       case Flavor.prod:
         return 'prod';
@@ -24,6 +25,9 @@ extension FlavorExtension on Flavor {
         return 'uat';
     }
   }
+
+  @Deprecated('Use label instead; shadows Dart built-in EnumName.name')
+  String get name => label;
 
   String get appNameSuffix {
     switch (this) {
