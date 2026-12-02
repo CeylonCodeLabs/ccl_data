@@ -1,0 +1,4 @@
+- fix(Flavor): export FlavorExtension, add label getter, and add unit tests (Pasan Eramusugoda)
+- build(Deps): upgrade dependencies and bump to v0.1.0 (Pasan Eramusugoda)
+- refactor(Code): Optimizations (Pasan Eramusugoda)
+- initial configuration commit (Pasan Randula Eramusugoda)
