@@ -22,8 +22,6 @@ extension FlavorExtension on Flavor {
         return 'dev';
       case Flavor.uat:
         return 'uat';
-      default:
-        return 'unknown';
     }
   }
 
@@ -37,8 +35,6 @@ extension FlavorExtension on Flavor {
         return ' | DEV';
       case Flavor.uat:
         return ' | UAT';
-      default:
-        return ' | Unknown';
     }
   }
 }
